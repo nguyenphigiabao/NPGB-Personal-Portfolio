@@ -1,5 +1,7 @@
 # npgb — Personal Portfolio
 
+https://nguyenphigiabao.github.io/NPGB-Personal-Portfolio/
+
 Gia Bao's personal portfolio, built with plain HTML and CSS. The site introduces its owner, highlights skills, and showcases projects in progress.
 
 ## Sections
